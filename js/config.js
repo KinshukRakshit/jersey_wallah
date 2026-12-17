@@ -3,13 +3,13 @@
 // Supabase Dashboard -> Project Settings -> API Keys (use the Publishable key, never the Secret key!)
 
 export const SUPABASE_CONFIG = {
-  // Example: "https://nrucaxtbmpjpvpkzxdpb.supabase.co"
+  
   url: "https://drupvcuunolgwdirgkeq.supabase.co",
-  // Example: "sb_publishable_..." (or legacy anon public key)
+  
   publishableKey: "sb_publishable_dKAIQjud8Q8zLXwNF-aqyg_t-H7m2A6",
 };
 
-// Default shop contact details used before Supabase shop_settings is configured
+
 export const DEFAULT_SHOP_SETTINGS = {
   shop_name: "Jersey Wallah",
   owner_name: "Samrat Sasamal",
